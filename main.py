@@ -12,7 +12,7 @@ PLAYBOOK = (
     "Maps, writes personal outreach, books demos, and builds each "
     "receptionist from a template that texts back missed calls and books "
     "appointments automatically. Day 1: build the template and list 100 "
-    "businesses. Days 2-3: send 300 outreach emails. About 5% reply, 15 "
+    "businesses. Days 2-3: send 300 outreach emails. 5% reply, 15 "
     "conversations, 6 demos. Days 4-5: run the demos and close 4 clients. "
     "Days 6-7: deliver and collect payment by payment link before handover. "
     "The math: 4 x $260 = $1,040 gross. Payment fees at 2.9% take about $30, "
